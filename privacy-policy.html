@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>Privacy Policy — Starliot</title>
+  <style>
+    :root {
+      --bg: #070b17;
+      --surface: #0e162a;
+      --subtle: rgba(26, 40, 72, 0.72);
+      --border: rgba(147, 187, 255, 0.16);
+      --border-strong: rgba(147, 187, 255, 0.30);
+      --text: #f1f5fe;
+      --muted: #96acd0;
+      --faint: #637aa1;
+      --accent: #3b82f6;
+      --accent-2: #7dd3fc;
+      --ok-fg: #6ee7b7;
+      --ok-bg: rgba(16, 185, 129, 0.14);
+      --ok-border: rgba(52, 211, 153, 0.32);
+      --btn-fg: #ffffff;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f0e6;
+        --surface: #fffdf8;
+        --subtle: rgba(235, 228, 214, 0.78);
+        --border: rgba(41, 69, 53, 0.14);
+        --border-strong: rgba(41, 69, 53, 0.28);
+        --text: #1a271f;
+        --muted: #4f6255;
+        --faint: #7f9084;
+        --accent: #2a6b4b;
+        --accent-2: #2a6b4b;
+        --ok-fg: #1d593c;
+        --ok-bg: rgba(42, 107, 75, 0.10);
+        --ok-border: rgba(42, 107, 75, 0.26);
+        --btn-fg: #fffdf8;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI Variable",
+        "Segoe UI", system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: var(--btn-fg);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px -6px rgba(0, 0, 0, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background-color: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      color: var(--ok-fg);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 30px;
+      box-shadow: 0 12px 34px -12px rgba(0, 0, 0, 0.28);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+    }
+
+    .updated {
+      margin: 0 0 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin: 0 0 26px;
+    }
+
+    .summary-item {
+      padding: 12px 14px;
+      border-radius: 10px;
+      background-color: var(--subtle);
+      border: 1px solid var(--border);
+    }
+
+    .summary-item strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .summary-item span {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+      display: block;
+    }
+
+    h2 {
+      margin: 26px 0 8px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    h2:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 1.5px 5.5px;
+      border-radius: 5px;
+      background-color: var(--subtle);
+      border: 1px solid var(--border);
+      color: var(--accent-2);
+    }
+
+    .callout {
+      margin: 18px 0 6px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background-color: var(--subtle);
+      border: 1px solid var(--border-strong);
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .callout strong {
+      color: var(--text);
+    }
+
+    .footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px 18px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M4.5 7.6c1.6.1 2.7.5 3.6 1.5 1.1 1.2 1.6 3.1 2.4 4.3 2.5-2.6 6.2-4.6 9.9-7.9-1.1 4.6-4.1 8.4-8.2 10 1.4 1.2 2.9 2.2 3.7 3.6-2.5-.2-4.7-1.1-6.5-2.6-1.5 1.4-3.1 2.5-4.7 3.1.9-2.2 2.3-4.2 3.8-5.5-1.4-1.5-2.1-3.6-2.8-5.2-.3-.6-.7-1-1.2-1.3z"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">Starliot</div>
+          <div class="brand-sub">Job Filter &amp; Radar for LinkedIn · v1.7.0</div>
+        </div>
+      </div>
+      <span class="badge">100% Local · Zero Data Collection</span>
+    </header>
+
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective Date: December 2026 · Applies to Chrome, Microsoft Edge, and Firefox editions of Starliot</p>
+
+      <section class="summary-grid" aria-label="Privacy highlights">
+        <div class="summary-item">
+          <strong>Zero Data Collection</strong>
+          <span>No personal data is ever collected, transmitted, sold, or shared.</span>
+        </div>
+        <div class="summary-item">
+          <strong>Zero Network Requests</strong>
+          <span>No backend servers, analytics, telemetry, trackers, or advertisements.</span>
+        </div>
+        <div class="summary-item">
+          <strong>Storage-Only Permission</strong>
+          <span>Uses only <code>chrome.storage.local</code> inside your browser.</span>
+        </div>
+      </section>
+
+      <h2>1. Core Privacy Principle</h2>
+      <p>
+        Starliot is engineered as a <strong>100% client-side, local-first browser extension</strong>.
+        All job filtering, description analysis, salary normalization, skill matching, and application tracking happen exclusively inside your browser on your own device.
+      </p>
+      <p>
+        Starliot makes <strong>zero network calls</strong> (no <code>fetch</code>, <code>XMLHttpRequest</code>, <code>WebSocket</code>, or <code>sendBeacon</code>), loads <strong>zero remote scripts, fonts, or CDNs</strong>, and contains <strong>zero analytics, telemetry, crash reporting, tracking pixels, or advertisements</strong>.
+      </p>
+
+      <h2>2. Data Stored Locally in Your Browser</h2>
+      <p>
+        To remember your preferences and offline job archive across browser sessions, Starliot stores the following data strictly in your browser's local extension storage (<code>chrome.storage.local</code>):
+      </p>
+      <ul>
+        <li><strong>Filter &amp; Radar Preferences:</strong> Toggle states (promoted, reposted, stealth reposts, no-salary, applied, seen, auto-expand, spam-mills shield), filter mode, preferred languages, blocked title keywords, experience threshold, target salary currency/period/minimum, skills list, green/red keywords, weekly application goal, theme &amp; animation preferences, and a local filtered-jobs counter for Time Saved.</li>
+        <li><strong>Lists &amp; History:</strong> Your company blacklist, spam-shield allowlist, and seen/hidden job ID history (bounded FIFO at 5,000 IDs).</li>
+        <li><strong>Offline Job Vault (<code>starliotVault</code>):</strong> Job snapshots you explicitly click <em>Save</em> on (title, company, URL, preserved job description, application stage, dates, and your personal notes — capped at 300 entries).</li>
+        <li><strong>Stealth Repost Radar Index (<code>starliotRepostIndex</code>):</strong> Local normalized title/company fingerprints and observed LinkedIn job IDs used solely to spot silent reposts (bounded FIFO at 5,000 entries).</li>
+        <li><strong>Company Memory (<code>starliotCompanyNotes</code>):</strong> Private company tags and short notes you create (capped at 500 companies).</li>
+        <li><strong>Search Profiles &amp; Quick-Copy Snippets (<code>starliotProfiles</code>, <code>starliotSnippets</code>):</strong> Up to 8 saved filter presets and up to 25 reusable text snippets for manual clipboard copying.</li>
+      </ul>
+      <p>
+        None of this data ever leaves your device unless <strong>you</strong> explicitly choose to export a local backup file.
+      </p>
+
+      <h2>3. Privacy-Safe Shareable Progress Card (PNG)</h2>
+      <p>
+        Inside the Offline Job Vault, Starliot includes an optional <em>Share Card</em> generator that renders a <code>1200×675</code> PNG image locally using the browser's Canvas 2D API.
+        By strict design, this image <strong>never includes company names, job titles, personal notes, job URLs, or any identifying user information</strong> — only aggregate numeric milestones (application count, interviews, offers, conversion rates, weekly goal progress, and optional filtered-jobs count).
+      </p>
+
+      <h2>4. Permissions &amp; Page Scope</h2>
+      <ul>
+        <li><strong><code>storage</code> permission:</strong> Used solely to persist your local settings and offline data in <code>chrome.storage.local</code>. Starliot does not request <code>tabs</code>, <code>cookies</code>, <code>webRequest</code>, <code>host_permissions</code>, or <code>web_accessible_resources</code>.</li>
+        <li><strong>Content Script Scope:</strong> Starliot's passive content script is scoped to <code>https://www.linkedin.com/*</code> so it can detect client-side navigation into LinkedIn Jobs (<code>/jobs/*</code>). Outside <code>/jobs/*</code>, Starliot remains completely idle with zero timers, zero DOM observers, and zero storage listeners.</li>
+        <li><strong>Sensitive Route Exclusions:</strong> Starliot explicitly excludes LinkedIn authentication, security, and account settings pages (<code>/login*</code>, <code>/uas/*</code>, <code>/checkpoint/*</code>, <code>/authwall/*</code>, <code>/signup*</code>, <code>/psettings/*</code>).</li>
+        <li><strong>Clipboard &amp; Outbound Links:</strong> <em>Copy for AI</em> and <em>Quick-Copy Snippets</em> copy text strictly to your clipboard only when you click them; Starliot never interacts with or auto-fills LinkedIn application forms. Quick Research links (Glassdoor, Reddit, News) are standard anchor links that open only when clicked.</li>
+      </ul>
+
+      <h2>5. Your Control: Export &amp; Deletion</h2>
+      <p>You retain full ownership and control over your local data at all times:</p>
+      <ul>
+        <li><strong>Export:</strong> Export your settings, company notes, search profiles, and snippets as a local JSON file from the Starliot popup (<em>Export</em>), or export your Offline Job Vault as a spreadsheet-ready UTF-8 CSV file.</li>
+        <li><strong>Selective Clearing:</strong> Clear seen/hidden history, remove individual company notes, delete profiles/snippets, delete saved Vault jobs, or click <em>Reset</em> in the popup footer.</li>
+        <li><strong>Complete Deletion:</strong> Uninstalling Starliot from your browser permanently deletes all locally stored extension data.</li>
+      </ul>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        If Starliot's privacy practices ever change in a future release, this policy will be updated alongside the extension version and effective date before publication.
+      </p>
+
+      <div class="callout">
+        <strong>Independence Notice:</strong> Starliot is an independent tool and is not affiliated with, endorsed by, or connected to LinkedIn Corporation. All trademarks and product names belong to their respective owners.
+      </div>
+    </article>
+
+    <footer class="footer">
+      Starliot · 100% Local &amp; Private Job Filter &amp; Radar
+    </footer>
+  </main>
+</body>
+</html>
